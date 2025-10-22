@@ -7,10 +7,6 @@ public class Paciente extends Pessoa {
 
 	// Método público conforme diagrama (assinatura)
 	public void agendarConsulta() {
-		if (convenio == null || convenio.trim().isEmpty()) {
-			System.out.println("Paciente " + getNome() + " não possui convênio definido. Agendamento como particular.");
-		} else {
-			System.out.println("Consulta agendada para: " + getNome() + " (Convênio: " + convenio + ")");
-		}
+		// implementação não necessária
 	}
 }
