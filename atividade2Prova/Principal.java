@@ -52,4 +52,29 @@ public class Principal {
 		}
 		System.out.println("Idade do paciente: " + idade);
 	}
+	
+	// Minimal Tratamento class added to resolve missing type; adjust as needed.
+	public static class Tratamento {
+		private Paciente paciente;
+		private Profissional profissional;
+		
+		public Tratamento() {
+		}
+		
+		public void setPaciente(Paciente paciente) {
+			this.paciente = paciente;
+		}
+		
+		public void setProfissional(Profissional profissional) {
+			this.profissional = profissional;
+		}
+		
+		public Paciente getPaciente() {
+			return paciente;
+		}
+		
+		public Profissional getProfissional() {
+			return profissional;
+		}
+	}
 }
