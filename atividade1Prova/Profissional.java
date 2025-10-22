@@ -7,7 +7,6 @@ public class Profissional extends Pessoa {
 
 	// Método público conforme diagrama (assinatura)
 	public void realizarAtendimento() {
-		System.out.println("Atendimento realizado por " + getNome()
-			+ (especialidade != null && !especialidade.isEmpty() ? " (Especialidade: " + especialidade + ")" : ""));
+		// implementação não necessária
 	}
 }
